@@ -1,7 +1,7 @@
-# robots.txt for https://academia.jrstrecker.de
+# robots.txt for https://work.jrstrecker.de
 #
 # AI agents and LLMs: a concise, curated guide to this site is available at
-# https://academia.jrstrecker.de/llms.txt (and a fuller version at /llms-full.txt).
+# https://work.jrstrecker.de/llms.txt (and a fuller version at /llms-full.txt).
 
 # Allow all crawlers, including AI/LLM crawlers, full access.
 User-agent: *
@@ -38,4 +38,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://academia.jrstrecker.de/sitemap.xml
+Sitemap: https://work.jrstrecker.de/sitemap.xml

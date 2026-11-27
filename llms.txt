@@ -21,12 +21,12 @@ Personalization, Mixed Reality, Ubiquitous Computing, Privacy, Algorithms and So
 
 ## Key Pages
 
-- [About](https://academia.jrstrecker.de/): Biography, affiliation, and research overview.
-- [Personalized Reality](https://academia.jrstrecker.de/personalized-reality/): Detailed overview of the dissertation, the RUPS model, and the four research questions, with all referenced publications.
-- [Publications](https://academia.jrstrecker.de/publications/): Full list of peer-reviewed publications, filterable by topic.
-- [Talks](https://academia.jrstrecker.de/talks/): Invited and public talks.
-- [Teaching](https://academia.jrstrecker.de/teaching/): Supervised theses and teaching assistant roles.
-- [Community Service](https://academia.jrstrecker.de/communityservice/): Reviewing and academic service.
+- [About](https://work.jrstrecker.de/): Biography, affiliation, and research overview.
+- [Personalized Reality](https://work.jrstrecker.de/personalized-reality/): Detailed overview of the dissertation, the RUPS model, and the four research questions, with all referenced publications.
+- [Publications](https://work.jrstrecker.de/publications/): Full list of peer-reviewed publications, filterable by topic.
+- [Talks](https://work.jrstrecker.de/talks/): Invited and public talks.
+- [Teaching](https://work.jrstrecker.de/teaching/): Supervised theses and teaching assistant roles.
+- [Community Service](https://work.jrstrecker.de/communityservice/): Reviewing and academic service.
 
 ## Selected Publications
 
